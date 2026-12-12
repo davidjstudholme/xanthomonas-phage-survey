@@ -2,6 +2,13 @@
 
 This research repository preserves computational analyses of phage-associated sequences and bacterial genome annotations across several Xanthomonas datasets. It is a working research record rather than a validated reference database.
 
+## Research documentation
+
+- [Historical archive audit and summary tables](ARCHIVE_AUDIT.md)
+- [Software references and scientific context](SOFTWARE_REFERENCES.md)
+- [Research roadmap](RESEARCH_ROADMAP.md)
+- [Research handover](RESEARCH_HANDOVER.md)
+
 ## Repository organisation
 
 | Directory | Dataset label |
