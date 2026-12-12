@@ -1,4 +1,4 @@
-# Broad Xc comparative dataset
+# Broad *Xanthomonas campestris* (Xc) comparative dataset
 
 [Repository overview](../README.md)
 

@@ -1,4 +1,4 @@
-# Xcc dataset
+# *Xanthomonas campestris* pv. *campestris* (Xcc) dataset
 
 [Repository overview](../README.md)
 

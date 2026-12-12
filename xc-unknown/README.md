@@ -1,4 +1,4 @@
-# Xc dataset with unresolved designation
+# *Xanthomonas campestris* (Xc) records with unresolved designation
 
 [Repository overview](../README.md)
 
