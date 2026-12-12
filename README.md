@@ -4,6 +4,8 @@ This research repository preserves computational analyses of phage-associated se
 
 ## Research documentation
 
+- [Related historical X. oryzae study: context and aggregate findings](RELATED_ORYZAE_STUDY.md)
+
 - [Historical archive audit and summary tables](ARCHIVE_AUDIT.md)
 - [Software references and scientific context](SOFTWARE_REFERENCES.md)
 - [Research roadmap](RESEARCH_ROADMAP.md)
