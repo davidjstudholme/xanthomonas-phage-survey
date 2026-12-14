@@ -63,3 +63,7 @@ Computational predictions are not experimental evidence of infectivity, host ran
 - [NCPPB *Xanthomonas* genome reassessment](https://github.com/davidjstudholme/ncppb-xanthomonas)
 
 These are complementary resources, not evidence that identical assemblies were used.
+
+---
+
+[David J. Studholme](https://github.com/davidjstudholme) · [Research catalogue](https://github.com/davidjstudholme/davidjstudholme/blob/main/RESEARCH_CATALOGUE.md)
